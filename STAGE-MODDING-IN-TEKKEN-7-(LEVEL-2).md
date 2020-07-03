@@ -3,9 +3,9 @@ STAGE MODDING IN TEKKEN 7 (LEVEL 2)
 Pre-Requisites
 - All pre-reqs from STAGE MODDING IN TEKKEN 7 (LEVEL 1)
 - Knowledge of what a file path is
-- A hex editing program (e.g. HxD is a free program)
-- CompareIt! Tool (Optional)
-- Texture editing.
+- A hex editing program (e.g. HxD is a free program [Link to Program Website](https://mh-nexus.de/en/hxd/))
+- CompareIt! Tool (Optional) [Link to Program Website](https://www.grigsoft.com/wincmp3.htm)
+- Texture editing. [Dennis Stanistan's Texture Editing Tool](https://dennisstanistan.com/blog/207/tekken-7-toolkit-v0-2-0-0-new-feature-texture-editor/)
 
 GENERAL INFORMATION
 

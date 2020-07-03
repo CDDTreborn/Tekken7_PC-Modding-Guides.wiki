@@ -4,7 +4,7 @@ Pre-Requisites:
 - Knowledge of how to unpak and repak game files with quickbms. 
 - Unpak’d game files (e.g. *.uasset, *.umap)
 - Read the Tekken 7 Stage Modding Guide by Moruma or similar guides [Moruma's Guide](https://www.reddit.com/r/Tekken/comments/7yxjat/tekken_7_stage_modding_guide_by_moruma/)
-- Knowledge of how to use U4pak to repak files after editing and structuring the pak folder correctly.
+- Knowledge of how to use U4pak to repak files after editing and structuring the pak folder correctly. [Reference: Deviant Art's bbbSFXT Model Swapping Guide](https://www.deviantart.com/bbbsfxt/journal/Tekken-7-Model-Swapping-Tutorial-691378490)
 - Willingness to embrace the art of Trial and Error
 
 GENERAL INFORMATION

@@ -41,6 +41,7 @@ You can always keep versions of your edits and name them something u can recall 
 Up until now only the stage info has been modified but you can go even deeper. You can do this by modding the stage textures. You will find most textures in "quickbms/out/TekkenGame/Stages/". Stage specific items are located in their respective stgXX folders. Shared and common items are in their own folders at the bottom.  Within the stages you can find the texture assets in ".../Stages/stgXX/shader/textures". Finding out which textures to edit can be straight forward or tedious.
 
 **Texture Identifying **
+
 Using your map viewer (CompareIt or Hex) find the name of a mesh and look at its file path.
 In your viewer follow that path and view it.
 If a texture is in their follow the path to it.

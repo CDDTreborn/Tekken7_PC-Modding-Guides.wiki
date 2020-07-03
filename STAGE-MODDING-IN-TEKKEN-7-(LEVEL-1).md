@@ -7,6 +7,10 @@ Pre-Requisites:
 - Knowledge of how to use U4pak to repak files after editing and structuring the pak folder correctly. [Reference: Deviant Art's bbbSFXT Model Swapping Guide](https://www.deviantart.com/bbbsfxt/journal/Tekken-7-Model-Swapping-Tutorial-691378490)
 - Willingness to embrace the art of Trial and Error
 
+Suggested Action
+- Create an account on DeviantArt to showcase and share your work
+- Join the Modding Zaibatsu Discord [Modding Zaibatsu Discord](https://discord.gg/4eKxJVg) (Follow Discord Rules)
+
 GENERAL INFORMATION
 
 Maps

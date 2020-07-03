@@ -3,7 +3,7 @@ STAGE MODDING IN TEKKEN 7 (LEVEL 1)
 Pre-Requisites:
 - Knowledge of how to unpak and repak game files with quickbms. 
 - Unpak’d game files (e.g. *.uasset, *.umap)
-- Read the Tekken 7 Stage Modding Guide by Moruma or similar guides
+- Read the Tekken 7 Stage Modding Guide by Moruma or similar guides [Moruma's Guide](https://www.reddit.com/r/Tekken/comments/7yxjat/tekken_7_stage_modding_guide_by_moruma/)
 - Knowledge of how to use U4pak to repak files after editing and structuring the pak folder correctly.
 - Willingness to embrace the art of Trial and Error
 

@@ -11,3 +11,13 @@ TIPS
 - TEXTURE EDITING
 - - Don't re-invent the wheel. If putting a graphic on a t-shirt that is a square...look at existing customs that have square logos and match the Map file like a stencil. Very helpful in navigating images distorted by the female anatomy.
 
+MULTI CCI - Alisa Winterdress
+- 3 CCI available + the base CCI
+- UAR swap the CI to the base CI
+- For simple swaps that won't require texture or mesh editing use the desired CCI
+- For complex swaps that require texture or mesh editing will need to use an unused SK (e.g. korea caps in Head category)
+- When doing MI swaps and and an MI shares a base name with another (eg. head_A and head) swap the longer ext first. If only the first is needed then swap the longer with another MI temporarily, then swap the shorter MI, an then swap the longer MI back to original. Alternatively, you can hex edit the longer name temporarily then do the swap and then rename back to original.
+- Color mapping is based on the original CCI. still working on understanding exactly how its setup for winterdress cci.
+- To edit mesh that needs to be unique swap the SK with an unused one and then use the CCI of the unused SK that was chosen.
+- To edit MI that needs to be unique find the MI in the SK asset, UAR swap that MI with the unused MI,  
+

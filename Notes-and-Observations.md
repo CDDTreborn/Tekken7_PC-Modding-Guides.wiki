@@ -21,3 +21,31 @@ MULTI CCI - Alisa Winterdress
 - To edit mesh that needs to be unique swap the SK with an unused one and then use the CCI of the unused SK that was chosen.
 - To edit MI that needs to be unique find the MI in the SK asset, UAR swap that MI with the unused MI,  
 
+MI Edits
+- Swap MI_CH_Base 
+- - MI_CH_Base_rainbow: enables rainbow color switch
+
+HEX alpha table
+Hex Opacity Values
+
+100% — FF
+95% — F2
+90% — E6
+85% — D9
+80% — CC
+75% — BF
+70% — B3
+65% — A6
+60% — 99
+55% — 8C
+50% — 80
+45% — 73
+40% — 66
+35% — 59
+30% — 4D
+25% — 40
+20% — 33
+15% — 26
+10% — 1A
+5% — 0D
+0% — 00

@@ -61,10 +61,16 @@ EX: T_CH_cmn_oph_feather_D to T_CH_yos_exp_1p_blade_E = T_CH_cmn_oph_feather_D-n
 EX: /Game/Character/Item/Meshes/yos/Extra/yos_exp_1p/Texture/"T_CH_yos_exp_1p_blade_E
 EX: MI_CH_cmn_oph_feather-new.uasset should now read T_CH_yosh_exp_1p_blade_E.uasset
 
-- Remove the -new MI1_texture3  created earlier
+- Remove the -new from the MI1_texture3 created earlier
 EX: T_CH_cmn_oph_feather_D-new to T_CH_cmn_oph_feather_D (UAR will not create a -new if one already exists)
 
 - UAR swap MI1_texture3 with the renamed MI3 = MI1_texture4
+EX: T_CH_cmn_oph_feather_D with T_CH_yosh_exp_1p_blade_E
 EX: a new file is created that should say T_CH_cmn_oph_feather_D-new
 
-- Rename 
+- Rename the created MI1_texture4 back to MI3 (you can look at it in Hex or CompareIt to see the changes)
+EX: T_CH_cmn_oph_feater_D-new to MI_CH_cmn_oph_feather
+EX: /Game/Character/Item/Meshes/cmn/Hair_Acc/cmn_oph_feather/Texture/T_CH_cmn_oph_feather_D
+
+- Delete the MI3 you renamed earlier
+EX: 

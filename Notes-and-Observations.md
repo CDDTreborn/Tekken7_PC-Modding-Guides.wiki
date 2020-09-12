@@ -49,3 +49,12 @@ Hex Opacity Values
 10% — 1A
 5% — 0D
 0% — 00
+
+Unique MI Swap
+- UAR swap MI1 with MI2 = MI1 -new
+EX: MI_CH_cmn_oph_feather to MI_CH_yos_exp_1p_emi
+- UAR swap MI1 texture with MI2 texture = MI1 texture -new
+EX: 
+- Rename MI1 -new to texture within the MI asset that will be replaced (e.g. MI2 texture)
+- UAR swap MI1 texture -new with the renamed MI2 texture = MI1 texture - new 
+- Rename 

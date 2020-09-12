@@ -50,7 +50,7 @@ Hex Opacity Values
 5% — 0D
 0% — 00
 
-Unique MI Swap
+CREATING A UNIQUE EDITABLE MI FROM AN EXISTING
 - UAR swap MI1 with MI2 = MI3
 EX: MI_CH_cmn_oph_feather to MI_CH_yos_exp_1p_emi = MI_CH_cmn_oph_feather-new
 
@@ -73,4 +73,13 @@ EX: T_CH_cmn_oph_feater_D-new to MI_CH_cmn_oph_feather
 EX: /Game/Character/Item/Meshes/cmn/Hair_Acc/cmn_oph_feather/Texture/T_CH_cmn_oph_feather_D
 
 - Delete the MI3 you renamed earlier
-EX: 
+EX: delete T_CH_yosh_exp_1p_blade_E
+
+Now your MI has been swapped and you can edit the texture as you see fit. I save the new assets in a folder so i an access them and use them later if needed.
+
+USING UNIQUE EDITABLE MI
+
+
+
+
+

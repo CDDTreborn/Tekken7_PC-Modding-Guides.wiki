@@ -51,10 +51,20 @@ Hex Opacity Values
 0% — 00
 
 Unique MI Swap
-- UAR swap MI1 with MI2 = MI1 -new
-EX: MI_CH_cmn_oph_feather to MI_CH_yos_exp_1p_emi
-- UAR swap MI1 texture with MI2 texture = MI1 texture -new
-EX: 
-- Rename MI1 -new to texture within the MI asset that will be replaced (e.g. MI2 texture)
-- UAR swap MI1 texture -new with the renamed MI2 texture = MI1 texture - new 
+- UAR swap MI1 with MI2 = MI3
+EX: MI_CH_cmn_oph_feather to MI_CH_yos_exp_1p_emi = MI_CH_cmn_oph_feather-new
+
+- UAR swap MI1_texture with MI2_texture = MI1_texture3
+EX: T_CH_cmn_oph_feather_D to T_CH_yos_exp_1p_blade_E = T_CH_cmn_oph_feather_D-new
+
+- Rename MI3 to texture within the MI asset that will be replaced (e.g. MI2_texture)
+EX: /Game/Character/Item/Meshes/yos/Extra/yos_exp_1p/Texture/"T_CH_yos_exp_1p_blade_E
+EX: MI_CH_cmn_oph_feather-new.uasset should now read T_CH_yosh_exp_1p_blade_E.uasset
+
+- Remove the -new MI1_texture3  created earlier
+EX: T_CH_cmn_oph_feather_D-new to T_CH_cmn_oph_feather_D (UAR will not create a -new if one already exists)
+
+- UAR swap MI1_texture3 with the renamed MI3 = MI1_texture4
+EX: a new file is created that should say T_CH_cmn_oph_feather_D-new
+
 - Rename 

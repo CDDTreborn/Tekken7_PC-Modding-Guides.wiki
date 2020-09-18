@@ -12,7 +12,15 @@
 - Kuma invisible with static devil kaz mesh floating in its place.
 
 0003 Devil Kuma
-- Swapped SK
+- CI for kum_fac contains two CI's 
+·········…ŸM····7···················;··7···/Game/Character/Item/CharacterItem/KUM/FACE/CI_kum_fac
+…ŒÑúF···/Game/Character/Item/Meshes/kum/Face/kum_fac/Material/kum_NeoFurAsset
+e];¿D···/Game/Character/Item/Meshes/kum/Face/kum_fac/Material/MI_kum_NeoFur
+,ËËB···/Game/Character/Item/Meshes/kum/Face/kum_fac/Meshes/SK_CH_kum_fac
+ð3¹OF···/Game/Character/Item/Meshes/kum/Face/kum_fac/Meshes/SK_CH_kum_fac_pom
+- Swapped each SK for with devil kaz SK, did not edit CI
+TEST: on graphics medium to low a static devil kaz appeared. On graphics high and ultra a static devil appeared and just a static NeoFur in a T-pose
+
 
 0004 Devil Kazuya // WIN
 - Swapped CCI (bdf_higeuncle with asa wintercoat)

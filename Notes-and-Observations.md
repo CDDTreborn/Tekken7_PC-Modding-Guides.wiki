@@ -81,5 +81,12 @@ USING UNIQUE EDITABLE MI
 
 
 
-
+SETUP AND BASICS TO SWAPPING
+ADD ITEMS TO A CHARACTER
+- CCI that you will use. This is the slot that you will be taking up in the customization menu
+- CI that you will load to that slot; usually the same as the CCI but can be different
+- A unique SK and CCI if you want to make mesh changes but not have them effect other chars. If changing a mesh that is already unique to the base character, typically does not need a new unique SK and CCI unless it is shared by other meshes (e.g. Feng's Lower Old which is used by 3 CCI's such as normal, custom uncolorable, and gold)
+- Know what CCI's you want to add. Do some upfront digging to determine if the name in game actually matches what the file is called.
+- Determine how much of the additional and base items you want to be colored...this can get tricky but hopefully i'll find an established method for picking and setting up colorization soon.
+- 
 

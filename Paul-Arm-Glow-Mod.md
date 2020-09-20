@@ -1,6 +1,6 @@
 Paul Arm Glow Mod Notes
 
-https://i.ibb.co/02gRTRR/Glowing-Arm.jpg
+Preview: https://i.ibb.co/wJ77VmV/Colorable-Glowing-Arm.jpg
 
 Indirect Impacts:
 - changes the dummy in practice mode to now have a glowing head.

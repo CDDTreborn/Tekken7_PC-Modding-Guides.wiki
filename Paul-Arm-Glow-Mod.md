@@ -13,6 +13,7 @@ Possible Fixes to Indirect Impacts:
 ASSET CHANGES
 
 SK_CH_pau_bdu_1p
+
 ···!··û±················%··E···/Game/Character/Item/Meshes/dek/Face/dek_fac/Material/MI_CH_dek_face
 s¡haL···/Game/Character/Common/shader/MaterialInstance/skin/pau/MI_CH_pau_skin_body
 wRï¨L···/Game/Character/Common/shader/MaterialInstance/skin/pau/MI_CH_pau_skin_hand
@@ -26,17 +27,20 @@ P.K5···/Game/Character/Common/Skeleton/SKT_CH_base_Skeleton
 Since the MI name for Jin's Glowing Eye (MI_CH_jin_gla_evil_eyes_IA) is longer than the MI name used in Paul's CCI (MI_CH_pau_bdu_1p_01) I swapped it into the MI for the practice dummy. 
 
 MI_CH_dek_face
+
 ·················o··<···/Game/Character/Common/shader/Material/M_CH_simple_Emissive
 §º•òE···/Game/Character/Item/Meshes/dek/Face/dek_fac/Material/MI_CH_dek_face
 s¡haa···/Game/Character/Item/Meshes/jin/Glasses/jin_gla_evil_eyes_IA/Texture/T_CH_jin_gla_evil_eyes_IA_D
 
 T_CH_jin_gla_evil_eyes_IA_D
+
 - edited the alpha to include entire texture (made the alpha channel completely white)
 - making the alpha darker reduces the intensity and increases the transparency.
 
 MI_CH_dek_face is swapped version of jin evil eye
 
-CCI_pau_bdu_1p_c1
+CCI_pau_bdu_1p_cus
+
 ····················;···/Game/Character/Item/CharacterItem/PAU/UPPER/CI_pau_bdu_1p
 ø,<···/Game/Character/Item/Customize/PAU/UPPER/CCI_pau_bdu_1p_cus
 –)L···/Script/CoreUObject·øI->···/Script/TekkenGame

@@ -10,6 +10,8 @@ Indirect Impacts:
 Possible Fixes to Indirect Impacts:
 - Use a customized SK in place of the 
 
+ASSET CHANGES
+
 SK_CH_pau_bdu_1p
 ···!··û±················%··E···/Game/Character/Item/Meshes/dek/Face/dek_fac/Material/MI_CH_dek_face
 s¡haL···/Game/Character/Common/shader/MaterialInstance/skin/pau/MI_CH_pau_skin_body

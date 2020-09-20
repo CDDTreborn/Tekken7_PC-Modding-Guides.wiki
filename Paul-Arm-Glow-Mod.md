@@ -46,6 +46,7 @@ CCI_pau_bdu_1p_cus
 –)L···/Script/CoreUObject·øI->···/Script/TekkenGame
 
 MI_CH_pau_bdu_1p_01 Replaced with MI_CH_dek_face
+
 MI_CH_pau_bdu_1p_02 
 
 Available MI's in the lower part. Used Hex edit to replace the MI

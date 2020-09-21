@@ -1,3 +1,5 @@
+Download: https://www.deviantart.com/cddtreborn/art/Tekken-7-Char-Mod-Beastmode-Panda-855733674
+
 CI_dek_fac_def - CI_pan_fac_2p to keep from affecting other CCIs   
 ···l··4·················p··;···/Game/Character/Item/CharacterItem/DEK/FACE/CI_dek_fac_def
 fíûP···/Game/Character/Item/Meshes/pan/Face/pan_fac_naked/Material/MI_NeoFur_pan_naked

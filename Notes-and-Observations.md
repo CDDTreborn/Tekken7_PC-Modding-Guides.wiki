@@ -90,3 +90,17 @@ ADD ITEMS TO A CHARACTER
 - Determine how much of the additional and base items you want to be colored...this can get tricky but hopefully i'll find an established method for picking and setting up colorization soon.
 - 
 
+FOLDERS TO EXPLORE
+D:\quickbms\out\TekkenGame\Content\Mode\TreasureBattle\Sets\  
+- filled with multi cci CS files...not good for coloring but might be good for layering since they have more cci slots
+D:\quickbms\out\TekkenGame\Content\Demo\StoryMode\Character\Sets\CI_kaz_bdl_naked_sty12.uasset
+- more CS with multi cci options...some cci's might have some additional drama triggers?
+D:\quickbms\out\Character\tekken_bowl\chara\Mesh\
+- spare SK with CCI/CI and MIs for all characters
+
+
+FILES TO PLAY WITH LATER
+D:\quickbms\out\TekkenGame\Content\Character\Thumbnail\Mesh\SK_CH_kaz_fac_mannequin.uasset
+- face with no mouth?
+
+

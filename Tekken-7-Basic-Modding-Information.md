@@ -73,6 +73,7 @@ NIN - Nina
 NSA - Negan
 NSB - Leroy
 NSC - Fahkumram
+NSD - Lidia
 PAN - Panda
 PAU - Paul
 STE - Steve
@@ -118,8 +119,11 @@ stg26 - Jungle Outpost 2
 stg27 - Twilight Conflict 2
 stg28 - Last Day On Earth
 stg30 - Cave Of Enlightenment
+stg31 - Vermillion Gates
+stg32 - Island Paradise
 stg80 / stg29 - Infinite Azure 2
 stg81 - Unused infinite only version of Devils Pit
+
 stg90 - Bowling Alley
 stgChr_cust - Customization stage
 stgChr_view - Colorchanging part of the Customization stage

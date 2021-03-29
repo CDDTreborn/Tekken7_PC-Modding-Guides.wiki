@@ -174,11 +174,11 @@ https://www.gimp.org/
 Credit: ModdingZaibatsu Community on Discord
 
 3D MODEL RESOURCES:
-Renderhub.com
-DeviantArt.com
-RigModels.com
-Open3dlab.com
-Smutbase.com (NSFW)
+Renderhub.com https://www.renderhub.com/3d-models/characters
+DeviantArt.com https://www.deviantart.com/
+RigModels.com https://rigmodels.com/index.php
+Open3dlab.com https://open3dlab.com/
+Smutbase.com (NSFW) https://smutba.se/
 
 
 

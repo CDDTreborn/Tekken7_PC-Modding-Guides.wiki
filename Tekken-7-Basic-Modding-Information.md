@@ -173,6 +173,14 @@ https://www.gimp.org/
 
 Credit: ModdingZaibatsu Community on Discord
 
+3D MODEL RESOURCES:
+Renderhub.com
+DeviantArt.com
+RigModels.com
+Open3dlab.com
+Smutbase.com (NSFW)
+
+
 
 
 

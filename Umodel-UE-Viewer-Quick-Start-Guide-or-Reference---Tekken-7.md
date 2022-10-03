@@ -149,7 +149,7 @@ To export I advise first setting up the folder it will be exported to.
 - once set you can also export by selecting an asset, right-click, then select export. It will be sent to 
 the folder you previously sent and won't change till you change it.
 
-**EXTRACTING Assets **
+**EXTRACTING Assets**
 - Most assets within the game cannot be exported but we have programs that allow us to manipulate them in 
 their asset form.
 - This is commonly used for CI, CCI, CS, some images, umaps, etc.

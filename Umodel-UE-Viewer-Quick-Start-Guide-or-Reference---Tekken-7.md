@@ -1,6 +1,6 @@
-QUICK START - Umodel and Tekken ModdingZaibatsu
+* QUICK START - Umodel and Tekken ModdingZaibatsu
 
-OBJECTIVE:
+* OBJECTIVE:
 This quick guide is meant to get you familiar with umodel and how it's used in Tekken Modding.
 This will not show you how to mod. There is also more to find and play with in this program than
 I have provided so explore and see what more you can find.

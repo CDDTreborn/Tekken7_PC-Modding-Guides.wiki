@@ -40,7 +40,7 @@ Use any software you wish to edit the sounds you want to use. Various options ar
 
 _PROTIP: You do not need to change the names of your .wav files to match a game .wem number. You do need to make sure that spaces are replaced with a "-" or "_". This allows you to name a file so that you know what you are selecting in the future. _
 
-# 4. **Setting up Wwwise Audio**
+# 5. **Setting up Wwwise Audio**
 
 Fire up Wwise Editor, and create a new project, accepting the defaults. The first thing you want to do is get rid of the default sounds (if any). The only work unit should be the default work unit.
 
@@ -62,7 +62,7 @@ To get your .wems, they’re in (Wwise projects directory)(project name).cache\W
 
 _PROTIP: Go the SFX folder and create a shortcut, then place the shortcut in a place that is easiest to get to so you won't need to keep navigating thru the folders to get there._
 
-# 5. **Editing the Soundbank**
+# 6. **Editing the Soundbank**
 
 Now that you have your .wems and your .wav all ready to go it's time to do the final step of making a usable .bnk file.
 
@@ -75,7 +75,7 @@ Now that you have your .wems and your .wav all ready to go it's time to do the f
 
 - Once you are done then hit "Save". You will need to use the same name that is in the game for the .bnk file. The program will let you know that the files were successfully replaced.
 
-# 6. **Finish the Mod**
+# 7. **Finish the Mod**
 
 Create a mod folder with the following folder structure:
 - Mod Name_P > TekkenGame > Content > WwiseAudio > Windows > (put your modded .bnk here)

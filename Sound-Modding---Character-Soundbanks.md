@@ -1,4 +1,4 @@
-# 1. **Pre-Requisites**
+# 1. **Prerequisites**
 
 - Tekken Game
 - Wwise Audio (https://www.audiokinetic.com/en/download/)
@@ -23,19 +23,19 @@ _(This process allows you to turn all of the .wems into .wavs which allows you t
 - Go to your extracted .wem files (From step 2) and look for a character sound-bank file that you want to use. Example: AkBankVoiceBRY.bnk
 - Make a copy of the .bnk and paste it into the unzipped t7voicemod folder. Then drag and drop the .bnk onto a file called extractwavs.bat. A cmd window will open. Hit enter and it will extract all of the .wems as .wav files. Grab all of the .wavs and move them to a separate folder. You can play thru them to see what each sound is and note the number for later use. 
 
-PROTIP: Character soundbanks include character specific audio: Intro/Outro, Generic Attack, Generic Damage, and Special Moves. Until a proper list is made you may have to use some trial and error to determine exactly which sound you want to replace; below is a summary of the types of audio included in the soundbanks.
+PROTIP: Character sound-banks include character-specific audio: Intro/Outro, Generic Attack, Generic Damage, and Special Moves. Until a proper list is made you may have to use some trial and error to determine exactly which sound you want to replace; below is a summary of the types of audio included in the sound-banks.
 Intro/Outro audio will be for the intro, outros, and any sounds associated with it.
 Generic audio will be randomly played by the game for attack or damage.
-Special Move audio may be triggered a single move or shared amongst certain moves. These sounds only play during these moves.
+Special Move audio may be triggered by a single move or shared amongst certain moves. These sounds only play during these moves.
 
 # 4. **Prepping Replacement Audio for use in Tekken 7**
 
-Use any software you wish to edit the sounds you want to use. Various options are available for trying to make audio sound its best when imported in Tekken. The tool I recommend for use due its simplicity, cost (free), and results is TFM Audio. 
+Use any software you wish to edit the sounds you want to use. Various options are available for trying to make audio sound its best when imported in Tekken. The tool I recommend for use due to its simplicity, cost (free), and results are TFM Audio. 
 
 - Open the TFM audio tool. Drag and drop your source audio into it.
-- In the settings window check box next to upmix audio to 5.1
-- In the lower right corner of the same window adjust volume.
-- On the far right change output format to wav
+- In the settings window check box next to up mix audio to 5.1
+- In the lower right corner of the same window adjust the volume.
+- On the far right change the output format to wav
 - The free tool converts up to 50 files at one time.
 
 _PROTIP: You do not need to change the names of your .wav files to match a game .wem number. You do need to make sure that spaces are replaced with a "-" or "_". This allows you to name a file so that you know what you are selecting in the future. _
@@ -44,13 +44,13 @@ _PROTIP: You do not need to change the names of your .wav files to match a game 
 
 Fire up Wwise Editor, and create a new project, accepting the defaults. The first thing you want to do is get rid of the default sounds (if any). The only work unit should be the default work unit.
 
-(Image)
+![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/9ecbc6a2-eacd-459e-a2a9-4f1deb7fc1de)
 
 Above the “Master-Mixer Hierarchy” folder there are a group of tabs, hit the “ShareSets” one. Expand the folder and double-click on the “Default Conversion Settings” item to edit it.
 
 (Image)
 
-A window will pop up, scroll to the right until you see a “Format” column, set that to **ADPCM** that is now what Tekken 7 uses in general. It should be default unless you did this before.
+A window will pop up, scroll to the right until you see a “Format” column, set that too **ADPCM** that is now what Tekken 7 uses in general. It should be the default unless you did this before.
 
 (Image)
 
@@ -60,7 +60,7 @@ After setting the default conversion settings, import all audio files you wish t
 
 To get your .wems, they’re in (Wwise projects directory)(project name).cache\Windows\SFX. Don’t rename them, copy them all to your clipboard.
 
-# 5. Editing the Soundbank
+# 5. **Editing the Soundbank**
 
 Now that you have your .wems and your .wav all ready to go it's time to do the final step of making a usable .bnk file.
 
@@ -68,15 +68,13 @@ Now that you have your .wems and your .wav all ready to go it's time to do the f
 - Select "Open" and navigate to the .bnk file for the character you want to use. In this example I used AkBankVoiceBRY.bnk. All of the .wems will be loaded up.
 - To replace a sound click on the empty block on the row for the .wem you want to replace then chose "Replace" from the top. Navigate to the converted .wems that you created and double-click or hit Open.
 - You will see that file appear next to the .wem it is replacing.
-- 
+- Once you are done then hit "Save". You will need to use the same name that is in the game for the .bnk file. The program will let you know that the files were successfully replaced.
 
+# 6. **Finish the Mod**
 
-
-
-- Grab a copy of the WWise Audio Launcher (https://www.audiokinetic.com/en/download/). You may need to log in/register. Once you have the launcher open, go to Install New Version and grab a 2018 version (I am unsure if any/latest versions work or not but I use this one.)
-
-- Once you have it downloaded launch it and follow the setup instructions on the TekkeMods.com guide 
-
+Create a mod folder with the following folder structure:
+- Mod Name_P > TekkenGame > Content > WwiseAudio > Windows > (put your modded .bnk here)
+- Pak it up and play the game.
 
 
 

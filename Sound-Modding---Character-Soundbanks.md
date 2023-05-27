@@ -44,21 +44,23 @@ _PROTIP: You do not need to change the names of your .wav files to match a game 
 
 Fire up Wwise Editor, and create a new project, accepting the defaults. The first thing you want to do is get rid of the default sounds (if any). The only work unit should be the default work unit.
 
-![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/9ecbc6a2-eacd-459e-a2a9-4f1deb7fc1de)
+![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/6e6a66cc-2fb1-48f0-8e5a-f68964f4dad4)
 
 Above the “Master-Mixer Hierarchy” folder there are a group of tabs, hit the “ShareSets” one. Expand the folder and double-click on the “Default Conversion Settings” item to edit it.
 
-(Image)
+![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/1ceeaa45-dd32-4311-8696-02eb58390c3c)
 
 A window will pop up, scroll to the right until you see a “Format” column, set that too **ADPCM** that is now what Tekken 7 uses in general. It should be the default unless you did this before.
 
-(Image)
+![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/76637925-9dc1-4266-a074-4ae0e4666756)
 
 After setting the default conversion settings, import all audio files you wish to use by going to File -> Project -> Import Audio Files, Hit "Import" in the new window that opens. Convert them by going to File -> Project -> Convert All Audio Files. The .wem files are now generated and cached.
 
-(Image)
+![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/d4751fd6-0065-459b-ad94-231bed396b12)
 
-To get your .wems, they’re in (Wwise projects directory)(project name).cache\Windows\SFX. Don’t rename them, copy them all to your clipboard.
+To get your .wems, they’re in (Wwise projects directory)(project name).cache\Windows\SFX. 
+
+_PROTIP: Go the SFX folder and create a shortcut, then place the shortcut in a place that is easiest to get to so you won't need to keep navigating thru the folders to get there._
 
 # 5. **Editing the Soundbank**
 
@@ -68,6 +70,9 @@ Now that you have your .wems and your .wav all ready to go it's time to do the f
 - Select "Open" and navigate to the .bnk file for the character you want to use. In this example I used AkBankVoiceBRY.bnk. All of the .wems will be loaded up.
 - To replace a sound click on the empty block on the row for the .wem you want to replace then chose "Replace" from the top. Navigate to the converted .wems that you created and double-click or hit Open.
 - You will see that file appear next to the .wem it is replacing.
+
+![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/69dfa6d1-5d8c-4ba0-988e-65d82d7bfb67)
+
 - Once you are done then hit "Save". You will need to use the same name that is in the game for the .bnk file. The program will let you know that the files were successfully replaced.
 
 # 6. **Finish the Mod**

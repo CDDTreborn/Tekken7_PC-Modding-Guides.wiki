@@ -1,4 +1,4 @@
-**What you Need**  
+# **What you Need**  
 Fluffyquack's UassetRenamer program  
 Access to the uasset files you want to manipulate.  
 U4Pak to repak the files for use.  
@@ -6,7 +6,7 @@ A hex editor or CompareIt to view the contents of the uasset files.
 - I have a list of links in my Tekken 7 Basic Modding Information page on my wiki.  
 
 
-**Swapping entire Files**
+## **Swapping entire Files**
 
 _This is for when you want to keep the base file but change what's inside of it completely to another file._
 
@@ -18,7 +18,7 @@ Go to the file that you want to change it to and click open.
 Uassetrenamer will close and you'll now have a new file with the extension "-new.uasset"  
 Remove the "-new" and pak it up.
 
-**Swapping file paths within a file**
+## **Swapping file paths within a file**
 
 _This is for when you want to edit just parts of a file._
 
@@ -38,7 +38,7 @@ Open up the file in a Uasset viewer like you did earlier to verify the changes.
 
 _Note: If you have multiple filepaths you want to change then you can repeat the process without verifying it till the end to save time._
 
-**TIPS:**  
+## **TIPS:**  
 - Keep files that you will re-use often in a folder for quick access
 - If the file is encrypted then uassetrenamer will not work. Decrypt it, do the change, and encrypt before paking it up.
 - If a filepath you want to change has a name that is shared with another you have to change the longer one first or it will remove a line within your file and it won't work.

@@ -1,11 +1,11 @@
 **QUICK START - Umodel and Tekken 7**
 
-**OBJECTIVE:**
+# **OBJECTIVE:**
 This quick guide is meant to get you familiar with umodel and how it's used in Tekken Modding.
 This will not show you how to mod. There is also more to find and play with in this program than
 I have provided so explore and see what more you can find.
 
-**UMODEL INTRO**
+## **UMODEL INTRO**
 
 Download umodel/ue viewer from here: https://www.gildor.org/en/projects/umodel#files
 
@@ -31,7 +31,7 @@ tools to access.
 There is an All Packages folder as the main and within it are several other folders. The one that 
 you will be using is called "Game" 
 
-**CHARACTER MODDING RELATED ASSETS**
+## **CHARACTER MODDING RELATED ASSETS**
 
 Character Models (mesh) Game\Character\Items\Mesh\
 - the mesh folders are separated into folders for each char by their 3 letter abbreviation
@@ -54,7 +54,7 @@ A list of some helpful information regarding abbreviations other info can be fou
 
 There are other mesh and assets available for extraction so feel free to do some exploring of your own
 
-**USER INTERFACE (UI) RELATED Assets**
+## **USER INTERFACE (UI) RELATED Assets**
 
 The majority of UI related images can be found following this path:
 - Game\UI_common\Texture2D\ReplaceImages
@@ -95,7 +95,7 @@ picking one in the customization screen. If both are not replaced then it will o
 one that may have been changed and the other will be default.
 - VS_CH_UNLOCK - same as above but for the ones that are unlockable
 
-**STAGE MODDING RELATED ASSETS**
+## **STAGE MODDING RELATED ASSETS**
 
 .umaps hold all of the stage data and tell the game what to load. They are not actual stages.
 You'll find them at a Game\Maps.
@@ -104,7 +104,7 @@ the mesh items that are used in the stages you will find at Game\Stage\ and then
 folder that it applies to or a specific folder outside of it starting T7_SX_. the "X" I'm using 
 is in place of the number on the folders.
 
-**ADDITIONAL INFO**
+## **ADDITIONAL INFO**
 
 Tekken follows a pretty clear naming convention but here are what some of the abbreviations for
 character assets that may not be listed elsewhere:
@@ -136,7 +136,7 @@ Mesh items
 - SM_ Static Mesh (static only animation would be moving the entire mesh as a single item) 
 - SKT_ Base Skeleton
 
-**EXPORTING Mesh and Textures as models and images.**
+## **EXPORTING Mesh and Textures as models and images.**
 
 With umodel you can extract and export mesh assets as a .psk or .gltf file. These can then be used in
 3D apps. 
@@ -149,7 +149,7 @@ To export I advise first setting up the folder it will be exported to.
 - once set you can also export by selecting an asset, right-click, then select export. It will be sent to 
 the folder you previously sent and won't change till you change it.
 
-**EXTRACTING Assets**
+## **EXTRACTING Assets as .uasset**
 - Most assets within the game cannot be exported but we have programs that allow us to manipulate them in 
 their asset form.
 - This is commonly used for CI, CCI, CS, some images, umaps, etc.

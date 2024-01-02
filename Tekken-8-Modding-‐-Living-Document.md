@@ -51,9 +51,13 @@ c. DesignAssign_Surface
 ## Customize_Set (CS_aml_miko)
 
 a. ItemPrefabSet: 
+
     1. IP_aml_har_1p (Hair)
+
     2. IP_aml_bdf_miko (Full Body Item)
+
     3. IP_aml_hed_miko (Head Item)
+
     4. IP_aml_fac (Face)
  
 

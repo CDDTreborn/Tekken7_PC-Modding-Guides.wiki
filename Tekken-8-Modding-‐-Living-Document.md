@@ -7,8 +7,28 @@ Overall Setup
 
 Example: aml_bdf_miko
 
-- Customize_Item
+Customize_Item (CI_aml_bdf_miko)
+DesignAssignSlotArray
 a. DesignAssign_Color ?
+    1. Assign_Color: RGBA / Hex FFF6E3DF
+    2. Assign_DontColor:
+    3. Assign_EnableChangeHue: "false"
+    4. Assign_Hue:
+    5. Assign_Saturation:
+    6. Assign_Brightness:
+b. DesignAssign_Pattern
+    1. Assign_ (Pattern/PatternHue/PatternSaturation/PatternBrightness)
+c. DesignAssign_Surface
+    1. Assign_Detail_AO_Normal_Map
+    2. Assign_Detail_AO_Pow
+    3. Assign_Detail_Normal_Pow
+    4. Assign_Detail_U
+    5. Assign_Detail_V
+    6. Assign_Metalness_Max
+    7. Assign_Metalness_Min
+    8. Assign_Roughness_Max
+    9. Assign_Roughness_Min
+
 
 
 - BaseItem (BI_)

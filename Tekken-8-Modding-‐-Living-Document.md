@@ -212,10 +212,61 @@ NOTE: Only seems to include the portions being used.
 
         turnBoostOffset: 0
 
-    
-    
+# Abbreviations
+
+## Char Names
+
+## Categories
+
+## Prefix and Suffix
+
+   CH: Character
+   SK: Skeletal Mesh
+   SKT: Skeleton
+   T_: Texture
+
+### Textures
+
+    Har/Hair
+
+        ADI: Alpha / Depth / Scatter ?
+
+        R: Root Mask
+
+        SCM: Scalp Mask
+
+        RMA: Roughness / Metallic / AO
+        
+        H: Height Map
+
+    Fac/Face
+
+        C: Color
+
+        R: Root
+
+        N: Normal
+
+        A: Alpha/Opacity
+
+        ADI: Alpha / Depth / Scatter ?
+
+        MTM: Metallic / Tint / MuscleMask ?
+
+        SCM: Scalp Mask
+
+        RAD: Roughness / AO / Dirt (Note: AO Blend 0.5 Multiply looks good)
+
 
     
+    
+# Unknowns
+
+- Proper and complete hair shader
+- Proper cloth shader
+- Proper skin shader
+
+
 
 
 

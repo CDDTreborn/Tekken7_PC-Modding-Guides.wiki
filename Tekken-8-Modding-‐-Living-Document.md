@@ -7,7 +7,7 @@ Overall Setup
 
 - _face_skin
 
-![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/1a464de6-2abc-4019-9277-68c35a1a32d0)
+![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/fd4af6a5-0678-4ff0-a676-48d68f756575)
 
 - MTM Node Group
 

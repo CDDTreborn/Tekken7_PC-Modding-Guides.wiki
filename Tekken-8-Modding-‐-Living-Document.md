@@ -255,7 +255,7 @@ NOTE: Only seems to include the portions being used.
 
         SCM: Scalp Mask
 
-        RAD: Roughness / AO / Dirt (Note: AO Blend 0.5 Multiply looks good)
+        RAD: Roughness (Note: I prefer to use this for specular in Blender) / AO (Note: AO Blend 0.5 Multiply looks good) / Dirt 
 
 
     

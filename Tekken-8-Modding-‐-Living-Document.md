@@ -55,6 +55,12 @@ _Example: aml_bdf_miko_
 
 NOTE: Only seems to include the portions being used.
 
+## BaseCharacterItem (BCI_aml_bdf_miko)
+
+    FighterId: 27
+
+    NOTE: 5 of 6 use FighterId: 27 and 1 (BCI_aml_bdf_1p) uses FighterId: 32.
+
 ## Customize_Item (CI_aml_bdf_miko)
 
     DesignAssignSlotArray (Includes 99 sections for settings)

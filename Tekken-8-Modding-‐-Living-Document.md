@@ -149,6 +149,70 @@ NOTE: Only seems to include the portions being used.
 
                 BlendAlphaMultiply
 
+## DynamicBone (DYB_Param_AML and DYB_Param_CSV_AML)  
+
+    Note: Females only
+
+    ItemBustParams (NOTE: Includes params for each IP that references an upper (e.g. bdf and bdu) for the character.
+
+        IP_aml_bdf_miko
+
+        ID: 4
+
+        L_Bust
+
+            BoneName: SWG_L_Bust
+
+            airResistance: 9000
+
+            MinAngleLimitVertical: -1
+
+            MaxAngleLimitVertical: 2
+
+            MinAngleLimitHorizon: 0
+
+            MaxAngleLimitHorizon: 0
+
+            goalStrength: 700
+
+            gravityScale: 0.5
+
+            fakeFrictionRateBust: 0.4
+
+            goalStrengthCoefBust: 0.2
+
+            horizontalVelocityLimit: 60
+
+
+        R_Bust
+
+            BoneName: SWG_R_Bust
+
+            airResistance: 9000
+
+            MinAngleLimitVertical: -1
+
+            MaxAngleLimitVertical: 5
+
+            MinAngleLimitHorizon: 0
+
+            MaxAngleLimitHorizon: 0
+
+            goalStrength: 700
+
+            gravityScale: 0.5
+
+            fakeFrictionRateBust: 0.4
+
+            goalStrengthCoefBust: 0.2
+
+            horizontalVelocityLimit: 60
+
+        virticalRotOffset: 0.1
+
+        turnBoostOffset: 0
+
+    
     
 
     

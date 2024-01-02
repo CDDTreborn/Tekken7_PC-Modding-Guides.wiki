@@ -3,6 +3,25 @@
 Overall Setup
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/27c6cdf1-cad5-4c2f-a62d-fada20cedae9)
 
+# Materials (Blender)
+
+- _face_skin
+
+![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/1a464de6-2abc-4019-9277-68c35a1a32d0)
+
+- MTM Node Group
+
+![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/b3f37d13-c8ab-4911-a04c-af7be137f0b6)
+
+- RAD Node Group
+
+![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/116b2d45-ff03-44dc-bf17-f7c66824434a)
+
+-T8 Normal Node Group
+
+![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/fa138bdc-2b6b-464c-a193-f90ed5ce251c)
+
+
 # Asset Hierarchy
 
 _Example: aml_bdf_miko_
@@ -258,7 +277,6 @@ NOTE: Only seems to include the portions being used.
         RAD: Roughness (Note: I prefer to use this for specular in Blender) / AO (Note: AO Blend 0.5 Multiply looks good) / Dirt 
 
 
-    
     
 # Unknowns
 

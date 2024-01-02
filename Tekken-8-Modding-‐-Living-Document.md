@@ -13,6 +13,18 @@ _Example: aml_bdf_miko_
 
             BaseItem
 
+                SourceSkeletalMeshSet: SK_..._msl
+
+                SourceProportionRigMesh: SK_..._prp
+
+                CatwalkClothCollisionAssetItem: CL_
+
+                PheonixDynamicBone Binaries: DYB_
+    
+                PheonixSkeletonBone Binaries: ???
+
+                GFurAssetItems: ???
+
             BaseCharacterItem
 
             CustomizeItem
@@ -102,6 +114,44 @@ NOTE: Only seems to include the portions being used.
             Assign_Roughness_Max
 
             Assign_Roughness_Min
+
+## BaseMakeItem (BMI_) Make-Up Items
+
+    Folders/Categories
+
+        _chk_ : Cheek
+
+            _C Color Map
+
+            _M Mask Map
+
+        _eym_ : Eye Make Up
+
+            _C Color Map
+
+            _RAD Roughness/Alpha/D?
+
+        _fap_ : Face Pattern
+
+            _C Color Map
+
+            _RAD Roughness/Alpha/D?
+
+            _M Mask Map
+
+        _lip_ : Lip Make Up
+
+            _C Color Map
+
+            _M Mask Map
+
+            AlbedoOpValue (RGBA/Hex)
+
+                BlendAlphaMultiply
+
+    
+
+    
 
 
 

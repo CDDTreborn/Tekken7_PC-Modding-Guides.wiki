@@ -7,89 +7,98 @@ Overall Setup
 
 _Example: aml_bdf_miko_
 
-## Customize_Item (CI_aml_bdf_miko)
-DesignAssignSlotArray (Includes 99 sections for settings)
+    Customize Set
 
-a. DesignAssign_Color ?
+        ItemPrefab
 
-    1. Assign_Color: RGBA / Hex FFF6E3DF
+            BaseItem
 
-    2. Assign_DontColor:
+            BaseCharacterItem
 
-    3. Assign_EnableChangeHue: "false"
-
-    4. Assign_Hue:
-
-    5. Assign_Saturation:
-
-    6. Assign_Brightness:
-
-b. DesignAssign_Pattern
-
-    1. Assign_ (Pattern/PatternHue/PatternSaturation/PatternBrightness)
-
-c. DesignAssign_Surface
-
-    1. Assign_Detail_AO_Normal_Map
-
-    2. Assign_Detail_AO_Pow
-
-    3. Assign_Detail_Normal_Pow
-
-    4. Assign_Detail_U
-
-    5. Assign_Detail_V
-
-    6. Assign_Metalness_Max
-
-    7. Assign_Metalness_Min
-
-    8. Assign_Roughness_Max
-
-    9. Assign_Roughness_Min
-
+            CustomizeItem
+   
 ## Customize_Set (CS_aml_miko)
 
-a. ItemPrefabSet: 
+    IP_aml_har_1p (Hair)
 
-    1. IP_aml_har_1p (Hair)
+    IP_aml_bdf_miko (Full Body Item)
 
-    2. IP_aml_bdf_miko (Full Body Item)
+    IP_aml_hed_miko (Head Item)
 
-    3. IP_aml_hed_miko (Head Item)
-
-    4. IP_aml_fac (Face)
+    IP_aml_fac (Face)
  
 ## Item_Prefab (IP_aml_bdf_miko)
 
-a. BaseItem: BI_aml_bdf_miko
+    BaseItem: BI_aml_bdf_miko
 
-b. BaseCharacterItem: BCI_aml_bdf_miko
+    BaseCharacterItem: BCI_aml_bdf_miko
 
-c. CustomizeItem: CI_aml_bdf_miko
+    CustomizeItem: CI_aml_bdf_miko
 
+## BaseItem (BI_aml_bdf_miko)
 
+    SetItemPositionId: 6
+ 
+    SourceSkeletalMeshSet: SK_CH_aml_bdf_miko_msl
 
+    SourceProportionRigMesh: 
 
-## BaseItem (BI_)
+    CatwalkClothCollisionAssetItem: CL_CH_aml_bdf_miko
 
-a. SourceSkeletalMeshSet (SK_ msl)
+    PheonixDynamicBone Binaries: DYB_CH_female_bust
+    
+    PheonixSkeletonBone Binaries:
 
-b. SourceProportionRigMesh (SK_ prp)
+    GFurAssetItems:
 
-c. CatwalkCloth
-
-1. "CL_CH_aml_bdf_miko"
-
-d. PheonixSkeleton/DynamicBone Binaries
-
-1. "DYB_CH_female_bust"
-
-e. GFurAssetItems
-
-f. SourceStatic Mesh
+    SourceStatic Mesh:
 
 NOTE: Only seems to include the portions being used.
+
+## Customize_Item (CI_aml_bdf_miko)
+
+    DesignAssignSlotArray (Includes 99 sections for settings)
+
+        DesignAssign_Color
+
+            Assign_Color: RGBA / Hex FFF6E3DF
+
+            Assign_DontColor:
+
+            Assign_EnableChangeHue: "false"
+
+            Assign_Hue:
+
+            Assign_Saturation:
+
+            Assign_Brightness:
+
+        DesignAssign_Pattern
+
+            Assign_ (Pattern/PatternHue/PatternSaturation/PatternBrightness)
+
+        DesignAssign_Surface
+
+            Assign_Detail_AO_Normal_Map
+
+            Assign_Detail_AO_Pow
+
+            Assign_Detail_Normal_Pow
+
+            Assign_Detail_U
+
+            Assign_Detail_V
+            
+            Assign_Metalness_Max
+
+            Assign_Metalness_Min
+
+            Assign_Roughness_Max
+
+            Assign_Roughness_Min
+
+
+
 
 
 

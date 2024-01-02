@@ -60,6 +60,16 @@ a. ItemPrefabSet:
 
     4. IP_aml_fac (Face)
  
+## Item_Prefab (IP_aml_bdf_miko)
+
+a. BaseItem: BI_aml_bdf_miko
+
+b. BaseCharacterItem: BCI_aml_bdf_miko
+
+c. CustomizeItem: CI_aml_bdf_miko
+
+
+
 
 ## BaseItem (BI_)
 

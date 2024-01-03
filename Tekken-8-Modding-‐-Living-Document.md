@@ -235,13 +235,23 @@ NOTE: Only seems to include the portions being used.
 
 _Example: ECI_grl_eff_00 (Kazuya default effect item)_
 
+## EffectCharacterItem (ECI_)
+
     EffectCharacterItem
+
         ItemName: 00 (01,02,03)
+
         FighterId: 8
+
         Particle
+
         CharacterEffectItems
-            ObjectName: "NiagaraSystem'ns_ef_GRL_02'",
+
+            ObjectName: "NiagaraSystem'ns_ef_GRL_02'", (NOTE: In T7 it was PS_ for Particle System; however, Niagra is the newest UE5 system)
+
             ObjectPath: /Game/Effect/Polariswork/Character/grl/NiagaraSystem/ns_ef_GRL_02.79
+
+## NiagraSystem (ns_)
 
     
 

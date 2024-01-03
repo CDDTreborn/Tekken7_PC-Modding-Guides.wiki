@@ -69,6 +69,9 @@ In this example, I'll change **stg23_geom.umap** to **stg22_geom.umap**. Rinse a
 
 If the mod isn't using all of the maps then it is most likely leaving those maps unchanged...if that is the case then it's a good idea to grab the maps not included in the mod from in-game and bring them over and rename them. For example, a modder might have edited the geom and reload but wanted to keep the lighting, effects, and sound. They don't need those in the mod because they are already in the game but since you are replacing a stage you will want the in-game lighting, effect, and sound to be loaded on the new stage. 
 
+
+## Step 5: Pack and Play
+
 Once the mods are all renamed then use u4pak or other paking tools to pak up the mod, throw it in your ~mods folder, and enjoy. If you run into issues, stop by the ModdingZaibatsu discord for some assistance.
 
 

@@ -22,7 +22,7 @@ Overall Setup
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/fa138bdc-2b6b-464c-a193-f90ed5ce251c)
 
 
-# Asset Hierarchy
+# Asset Hierarchy  (Customization)
 
 _Example: aml_bdf_miko_
 
@@ -230,6 +230,20 @@ NOTE: Only seems to include the portions being used.
         virticalRotOffset: 0.1
 
         turnBoostOffset: 0
+
+# Asset Hierarchy  (Effects)
+
+_Example: ECI_grl_eff_00 (Kazuya default effect item)_
+
+    EffectCharacterItem
+        ItemName: 00 (01,02,03)
+        FighterId: 8
+        Particle
+        CharacterEffectItems
+            ObjectName: "NiagaraSystem'ns_ef_GRL_02'",
+            ObjectPath: /Game/Effect/Polariswork/Character/grl/NiagaraSystem/ns_ef_GRL_02.79
+
+    
 
 # Abbreviations
 

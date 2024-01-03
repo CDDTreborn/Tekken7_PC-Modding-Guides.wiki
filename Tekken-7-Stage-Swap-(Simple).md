@@ -18,6 +18,16 @@ _B: Warm-Up Stage: stg22_
 
 With umodel or fmodel extract the umaps you want to use for your desired stage. Maps are found here: **_Game/Content/Maps/_**
 
+Grab all of the umaps that exist for the stage: debug, demo, effect, edit, geom, light, lightstatic, mob, reload, and sound. Typically debug, demo, and edit don't have much valuable info; however, it doesn't hurt and modded stages may use custom maps with those names.
+
+Umodel:
+
+    Select the umap
+
+    Go to "Tools" at the bottom then select "Save Selected package"
+
+    Identify the destination folder and hit "OK"
+
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/cd81864e-ba73-483b-ab68-40e202f47b1c)
 
 

@@ -9,6 +9,8 @@
 - u4pak or other packing and unpaking tools
 - Tekken 7 Ninja Tool (Optional)
 
+_Note: All game files are typically called assets and ue calls them uassets. Many different file types are contained within uassets however a few game files have unique extensions like .wem, .bnk, and .umap. In the case of stages the levels are called .umap._
+
 **Example:**
 
 _A: Howard Estate Stage to replace B: Warm-up Stage_
@@ -21,9 +23,9 @@ In this example Howard Estate is stg23 and Warm-Up Stage is stg22.
 
 ## Step 2A: (if using a modded stage skip to Step 2B) 
 
-With umodel or fmodel extract the umaps you want to use for your desired stage. Maps are found here: **_Game/Content/Maps/_**. 
+With umodel or fmodel extract the umaps you want to use for your desired stage. Umaps are found here: **_Game/Content/Maps/_**. 
 
-Grab all of the umaps that exist for the stage: debug, demo, effect, edit, geom, light, lightstatic, mob, reload, and sound. Typically debug, demo, and edit don't have much valuable info; however, it doesn't hurt and modded stages may use custom maps with those names.
+Grab all of the umaps that exist for the stage: debug, demo, effect, edit, geom, light, lightstatic, mob, reload, and sound. Typically debug, demo, and edit don't have much valuable info; however, it doesn't hurt, and modded stages may use custom maps with those names.
 
 Umodel:
 
@@ -41,7 +43,7 @@ Fmodel:
 
     Navigate to the Maps folder and select the appropriate umaps.
 
-    Right-Click and select extract 'asdlfajsfjasf
+    Right-click and select extract 'asdlfajsfjasf
 
 ## Step 2B: (if swapping a modded stage)
 
@@ -51,7 +53,19 @@ Fmodel:
 
 ## Step 3: Setup the mod folder
 
-Now with all the appropriate 
+Now with all the appropriate umaps it's time to build a very simple mod folder.
+
+Replace_with_name_of_your_mod_P / TekkenGame / Content / Maps
+
+If you deviate from this structure then your mod won't load because the game won't be able to find it.
+
+Take the umaps for the stage that you want to replace and put them in the Maps folder. In this example, I'll put all of the stg23 umaps in the folder.
+
+## Step 4: Rename the maps
+
+In most cases in modding you cannot simply rename a file and things work but for this mod that is all that needs to be done. Change the stg number of the maps in this folder to match the stg number of the maps you want to replace.
+
+In this example, I'll change **stg23_geom.umap** to **stg22_geom.umap**. If the stage being replaced does not have a particular map you can still rename it and put it in the mod...if the game doesn't need it then it won't load it. 
 
 
    

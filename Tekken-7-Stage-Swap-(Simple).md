@@ -14,7 +14,7 @@ _A: Howard Estate: stg23_
 
 _B: Warm-Up Stage: stg22_
 
-## Step 2: (if using a modded stage skip to ##)
+## Step 2A: (if using a modded stage skip to Step 2B)
 
 With umodel or fmodel extract the umaps you want to use for your desired stage. Maps are found here: **_Game/Content/Maps/_**
 
@@ -22,13 +22,32 @@ Grab all of the umaps that exist for the stage: debug, demo, effect, edit, geom,
 
 Umodel:
 
-    Select the umap
+    Navigate to the Maps folder and select the appropriate umaps.
 
-    Go to "Tools" at the bottom then select "Save Selected package"
+    Go to "Tools" at the bottom then select "Save Selected package".
 
-    Identify the destination folder and hit "OK"
+    Identify the destination folder and hit "OK".
 
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/cd81864e-ba73-483b-ab68-40e202f47b1c)
+
+Fmodel:
+
+(Image)
+
+    Navigate to the Maps folder and select the appropriate umaps.
+
+    Right-Click and select extract 'asdlfajsfjasf
+
+## Step 2B: (if swapping a modded stage)
+
+    Use an unpak tool to unpak the mod
+
+    Open the unpak'd folder and navigate to the Maps folder.
+
+## Step 3: 
+
+
+   
 
 
 

@@ -2,7 +2,14 @@
 
 - Swap any stage (in-game/mod) to Warm-up, Customization 1 and 2.
 
-## Example:
+# Pre-requisites:
+
+- Access to game and game files on PC
+- Access to umodel or fmodel (both easiy found on google)
+- u4pak or other packing and unpaking tools
+- Tekken 7 Ninja Tool (Optional)
+
+**Example:**
 
 _A: Howard Estate Stage to replace B: Warm-up Stage_
 
@@ -10,13 +17,11 @@ _A: Howard Estate Stage to replace B: Warm-up Stage_
 
 Identify the stage number you want the new stage to replace and if an in-game stage the number for that stage. A list of the stage numbers can be found [here](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/wiki/Tekken-7-Basic-Modding-Information)
 
-_A: Howard Estate: stg23_
+In this example Howard Estate is stg23 and Warm-Up Stage is stg22.
 
-_B: Warm-Up Stage: stg22_
+## Step 2A: (if using a modded stage skip to Step 2B) 
 
-## Step 2A: (if using a modded stage skip to Step 2B)
-
-With umodel or fmodel extract the umaps you want to use for your desired stage. Maps are found here: **_Game/Content/Maps/_**
+With umodel or fmodel extract the umaps you want to use for your desired stage. Maps are found here: **_Game/Content/Maps/_**. 
 
 Grab all of the umaps that exist for the stage: debug, demo, effect, edit, geom, light, lightstatic, mob, reload, and sound. Typically debug, demo, and edit don't have much valuable info; however, it doesn't hurt and modded stages may use custom maps with those names.
 
@@ -44,7 +49,9 @@ Fmodel:
 
     Open the unpak'd folder and navigate to the Maps folder.
 
-## Step 3: 
+## Step 3: Setup the mod folder
+
+Now with all the appropriate 
 
 
    

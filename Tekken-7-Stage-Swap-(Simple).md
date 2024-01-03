@@ -65,7 +65,11 @@ Take the umaps for the stage that you want to replace and put them in the Maps f
 
 In most cases in modding you cannot simply rename a file and things work but for this mod that is all that needs to be done. Change the stg number of the maps in this folder to match the stg number of the maps you want to replace.
 
-In this example, I'll change **stg23_geom.umap** to **stg22_geom.umap**. If the stage being replaced does not have a particular map you can still rename it and put it in the mod...if the game doesn't need it then it won't load it. 
+In this example, I'll change **stg23_geom.umap** to **stg22_geom.umap**. Rinse and repeat for all of the other maps. If the stage being replaced does not have a particular map you can still rename it and put it in the mod...if the game doesn't need it then it won't load it. 
+
+If the mod isn't using all of the maps then it is most likely leaving those maps unchanged...if that is the case then it's a good idea to grab the maps not included in the mod from in-game and bring them over and rename them. For example, a modder might have edited the geom and reload but wanted to keep the lighting, effects, and sound. They don't need those in the mod because they are already in the game but since you are replacing a stage you will want the in-game lighting, effect, and sound to be loaded on the new stage. 
+
+Once the mods are all renamed then use u4pak or other paking tools to pak up the mod, throw it in your ~mods folder, and enjoy. If you run into issues, stop by the ModdingZaibatsu discord for some assistance.
 
 
    

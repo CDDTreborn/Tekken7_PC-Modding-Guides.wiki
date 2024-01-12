@@ -6,9 +6,11 @@ Polaris/Content/UI/Widget/
 - - Normal - General Panels
 - - Selected - Based on if player 1, 2, or CPU selected the character
 - - Selected_White - Masks?
-- RageArts/Texture - 
+- RageArts/Texture - Rage Art Overlay Graphics and Materials
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/ad91dc04-9466-4076-a268-740bb7c6cfd9)
-
+- SideSelect/Texture - Side select graphics
+- StageSelect/Texture - General stage select items - No individual stage previews
+- Startup/Texture - Initial loading screen graphics
 
 # Life Bar
 

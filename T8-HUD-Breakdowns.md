@@ -7,10 +7,17 @@ Polaris/Content/UI/Widget/
 - - Selected - Based on if player 1, 2, or CPU selected the character
 - - Selected_White - Masks?
 - RageArts/Texture - Rage Art Overlay Graphics and Materials
-![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/ad91dc04-9466-4076-a268-740bb7c6cfd9)
 - SideSelect/Texture - Side select graphics
 - StageSelect/Texture - General stage select items - No individual stage previews
 - Startup/Texture - Initial loading screen graphics
+- TAM/Texture - Treasure and Arcade Mode related graphics
+- Rep_Texture/ - Replacement Textures (CS_ Character Select, 
+- - CS_BG_Character_L and _R - Character Select screen images on flags
+- - CS_Charactuer_Thumb_Normal (Faded image
+- CMN_RNK_L (Large) _S (Small)
+- CMN_RNK_Number_L (Large) _S (Small)
+
+
 
 # Life Bar
 

@@ -6,6 +6,8 @@ Polaris/Content/UI/Widget/
 - - Normal - General Panels
 - - Selected - Based on if player 1, 2, or CPU selected the character
 - - Selected_White - Masks?
+- RageArts/Texture - 
+![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/ad91dc04-9466-4076-a268-740bb7c6cfd9)
 
 
 # Life Bar

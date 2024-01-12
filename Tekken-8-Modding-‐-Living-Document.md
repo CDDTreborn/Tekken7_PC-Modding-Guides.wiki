@@ -3,6 +3,12 @@
 Overall Setup
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/27c6cdf1-cad5-4c2f-a62d-fada20cedae9)
 
+M_CH_skin_V3 (Dirty MI)
+![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/02f4f630-4464-4b18-9e24-a6c16f0b781e)
+![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/0e4c4a1e-16c9-4085-9872-877d963554c3)
+![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/901e16f4-0b13-410b-86b5-fd572f93b593)
+
+
 # Materials (Blender)
 
 - _face_skin

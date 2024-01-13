@@ -318,7 +318,7 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
 
     cat - Azucena - Cat
 
-    ccn - Jack - Cocoon?
+    ccn - Jack - Cocoon
 
     cht - Bryan - Cheetah
 
@@ -326,13 +326,13 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
 
     crw - Zafina - Crow
 
-    ctr - Claudio - ???
+    ctr - Claudio - Caterpillar
 
     dek - Practice Dummy - Dummy
 
     der - Asuka - Deer
 
-    ghp - Leo - ???
+    ghp - Leo - Grass Hopper
 
     grf - Paul - Giraffe
 
@@ -344,7 +344,7 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
 
     jly - Leroy - Jelly Fish
 
-    kal - Nina - Koala?
+    kal - Nina - Koala
 
     klw - Feng - Killer Whale
 

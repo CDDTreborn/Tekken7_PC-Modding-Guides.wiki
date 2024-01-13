@@ -308,34 +308,71 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
 
 # Character Names and IDs
 
-aml - Jun - Animal
-ant - Jin - Ant
-bbn - Raven - Babboon
-bsn - Steve - Bison
-cat - Azucena - Cat
-ccn - Jack - Cocoon?
-cht - Bryan - Cheetah
-crw - Reina? - Crow
-ctr - Claudio - 
-dek - Practice Dummy - Dummy
-der - Asuka - Deer
-ghp - Leo - ???
-grf - Paul - Giraffe
-grl - Kazuya - Gorilla
-hms - Lily - Hamster
-hrs - Shaeen - Horse
-jly - Lee - Jelly Fish
-kal _ Nina - Koala?
-klw - Feng - Killer Whale
-lzd - lars - Lizard
-mnt - Alisa - ???
-pgn - King - Pigeon
-pig - Law - Pig
-rat - Ling - Rat
-rbt - Kuma - Rabbit
-snk - Hwoarang - Snake
-swl - Devil Jin - Swallow
-ttr - Panda - ???
+    aml - Jun - Animal
+    
+    ant - Jin - Ant
+
+    bbn - Raven - Babboon
+
+    bsn - Steve - Bison
+
+    cat - Azucena - Cat
+
+    ccn - Jack - Cocoon?
+
+    cht - Bryan - Cheetah
+
+    cml - Yoshimitsu - Camel
+
+    crw - Zafina - Crow
+
+    ctr - Claudio - ???
+
+    dek - Practice Dummy - Dummy
+
+    der - Asuka - Deer
+
+    ghp - Leo - ???
+
+    grf - Paul - Giraffe
+
+    grl - Kazuya - Gorilla
+
+    hms - Lily - Hamster
+
+    hrs - Shaeen - Horse
+
+    jly - Leroy - Jelly Fish
+
+    kal - Nina - Koala?
+
+    klw - Feng - Killer Whale
+
+    kmd - Dragunov - Komodo Dragon
+
+    lon - Victor - Lion
+
+    lzd - Lars - Lizard
+
+    mnt - Alisa - Manatee
+
+    pgn - King - Pigeon
+
+    pig - Law - Pig
+
+    rat - Ling - Rat
+    
+    rbt - Kuma - Rabbit
+
+    snk - Hwoarang - Snake
+
+    swl - Devil Jin - Swallow
+
+    ttr - Panda - ???
+
+    wlf - Lee - Wolf
+
+    zbr - Reina - Zebra
 
 
 # Stage Names

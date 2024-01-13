@@ -306,6 +306,40 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
 
         RAD: Roughness (Note: I prefer to use this for specular in Blender) / AO (Note: AO Blend 0.5 Multiply looks good) / Dirt 
 
+# Character Names and IDs
+
+aml - Jun - Animal
+ant - Jin - Ant
+bbn - Raven - Babboon
+bsn - Steve - Bison
+cat - Azucena - Cat
+ccn - Jack - Cocoon?
+cht - Bryan - Cheetah
+crw - Reina? - Crow
+ctr - Claudio - 
+dek - Practice Dummy - Dummy
+der - Asuka - Deer
+ghp - Leo - ???
+grf - Paul - Giraffe
+grl - Kazuya - Gorilla
+hms - Lily - Hamster
+hrs - Shaeen - Horse
+jly - Lee - Jelly Fish
+kal _ Nina - Koala?
+klw - Feng - Killer Whale
+lzd - lars - Lizard
+mnt - Alisa - ???
+pgn - King - Pigeon
+pig - Law - Pig
+rat - Ling - Rat
+rbt - Kuma - Rabbit
+snk - Hwoarang - Snake
+swl - Devil Jin - Swallow
+ttr - Panda - ???
+
+
+# Stage Names
+
 
     
 # Unknowns

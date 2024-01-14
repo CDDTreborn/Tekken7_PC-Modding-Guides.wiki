@@ -274,7 +274,7 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
    SKT: Skeleton
    T_: Texture
 
-### Textures
+## Textures
 
     Har/Hair
 
@@ -305,6 +305,19 @@ _Example: ECI_grl_eff_00 (Kazuya default effect item)_
         SCM: Scalp Mask
 
         RAD: Roughness (Note: I prefer to use this for specular in Blender) / AO (Note: AO Blend 0.5 Multiply looks good) / Dirt 
+
+    Stage
+
+        C: Color (Color and Alpha)
+
+        N: Normal (DX BC5)
+
+        U: (MRA) / Metal / Roughness / Ambient Occlusion
+
+
+
+
+
 
 # Character Names and IDs
 

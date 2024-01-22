@@ -8,6 +8,10 @@ M_CH_skin_V3 (Dirty MI)
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/0e4c4a1e-16c9-4085-9872-877d963554c3)
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/901e16f4-0b13-410b-86b5-fd572f93b593)
 
+M_ENV_Base
+
+Content/Environment/Materials/M_ENV_Base
+![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/48067a9c-a09d-40b8-a118-b70ee75fee69)
 
 # Materials (Blender)
 

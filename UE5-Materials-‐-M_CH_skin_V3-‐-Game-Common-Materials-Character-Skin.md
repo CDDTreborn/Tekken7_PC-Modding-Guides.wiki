@@ -2572,3 +2572,6 @@
 	   NodeGuid=52CC47324FCCF9D63129CBBF31C6EFC5
 	End Object
 
+# Subsurface Profile - SP_skin_V2 - Character/Common/MaterialProfiles
+
+![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/4c495235-5468-45e4-b8cf-87be557042b1)

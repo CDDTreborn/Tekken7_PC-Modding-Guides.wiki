@@ -1,7 +1,5 @@
 Super basic guide to loading a BP with UE4SS to remove actors from stages.
 
-Setup UE4SS: Link
-
 Create an Empty Level
 ![image](https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/assets/67129479/72082920-dd58-46dd-ac54-d3b6fdad2634)
 
